@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/Documents_Projek_life-track-web-app_7a0bd5e8._.js",
+        "server/edge/chunks/3f667_@supabase_storage-js_dist_module_ab864937._.js",
+        "server/edge/chunks/3f667_@supabase_auth-js_dist_module_ed388bb7._.js",
+        "server/edge/chunks/3f667_4ce007ab._.js",
+        "server/edge/chunks/[root-of-the-server]__d7f9c5da._.js",
+        "server/edge/chunks/turbopack-Documents_Projek_life-track-web-app_edge-wrapper_abb5a746.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "^(?:\\/(_next\\/data\\/[^/]{1,}))?(?:\\/((?!_next\\/static|_next\\/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*))(\\\\.json)?[\\/#\\?]?$",
+          "originalSource": "/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "V2sg7l53AXZRKT3Bn/gFhPvhMXBJEwijhEpOUqEU50w=",
+        "__NEXT_PREVIEW_MODE_ID": "3b839a7f20f603e182a714378ee93fab",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "2b160d5dd3abcaf26188d4ec22f6e768dea1237115baf60d4e4236c8772e861f",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "c35a63d6d2cd30706f0176a73fd2a6dbdf377f769e20b44bebfda52d36a2e06b"
+      }
+    }
+  },
+  "sortedMiddleware": [
+    "/"
+  ],
+  "functions": {}
+}
