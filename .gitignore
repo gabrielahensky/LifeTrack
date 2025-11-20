@@ -18,12 +18,13 @@ build/
 .env.production.local
 
 # Logs
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# OS files
+# OS generated files
 .DS_Store
 Thumbs.db
 
@@ -33,8 +34,7 @@ Thumbs.db
 *.sublime-workspace
 *.sublime-project
 
-# Miscellaneous
-*.log
+# Miscellaneous cache/temp files
 *.swp
 *.tmp
 .cache/
